@@ -1,1 +1,1 @@
-***** [Lyx](https://www.lyx.org/)
+[Lyx](https://www.lyx.org/)
