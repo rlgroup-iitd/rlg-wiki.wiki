@@ -25,7 +25,7 @@ Feedback is a two-way conversation. You should actively ask questions rather tha
 
 It is a good idea to actively seek feedback from peers and experienced academics. Have an open attitude towards feedback rather than be defensive. This does not mean that you have to accept unfounded criticism or that you have to change your ideas and methods if you disagree with the feedback. However, think carefully about any feedback you get, and whether you may in fact want to change aspects in your work to address the feedback. This may mean extra work, but the resulting improvements can make the difference between an accepted and rejected paper.
 
-## Assessment of student's progress
+## Assessment
 
 Besides the annual review milestones required by the Department/Institute, I use a combination of short-term and long-term criteria to assess your progress:
 
