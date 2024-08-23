@@ -14,6 +14,17 @@ It is important to put significant thought into these questions, including writi
 
 You can further maximise the impact of your work by exploring new problems which are significantly different from prior work. For example, if there is a widely-used but limiting assumption in the literature, your research could be the first to attempt to eliminate or relax this assumption. Exploring new problems can maximise your impact because others may follow your direction, in which case they are likely to cite your work. In contrast, it is relatively less exciting to work on iterative improvements, i.e. "doing more of the same", which may be easily overlooked (or ignored) by others in the field.
 
+
+## Finding open problems and challenge tasks
+
+My advice for finding open problems and challenge tasks:
+
+Read: Start by reading papers in your area. In the process, try to identify limitations in existing algorithms, such as restrictive assumptions in the used models and algorithms. Assumptions in evaluation settings may also hint at limitations of the algorithms. Try to identify common limitations across algorithms to maximise the relevance and impact of your work. Survey papers often contain sections on open problems which can give useful inspiration (e.g. [[1]](https://arxiv.org/abs/1709.08071), [[2]](https://arxiv.org/abs/1906.04737), [[3]](https://arxiv.org/abs/1910.00927)). Once a technical problem has been identified, try to formulate challenge tasks which require a solution to the problem.
+
+Play: Implement a collection of state-of-the-art and/or baseline algorithms in the field and test them on some recent benchmark tasks. By using these algorithms to solve difficult tasks, you will gain a deeper understanding of their inner workings and their limitations, some of which may not be apparent from their original papers. Based on this experience, try to identify important open problems and new challenge tasks, for example by modifying the tested benchmark tasks to highlight the open problem.
+
+Talk: Seek out and use opportunities to talk about your research and the research of others, whether in informal chats or formal presentations (e.g. group meetings, institute seminars, conferences/workshops, etc). Talking about your work requires you to express your ideas in a clear and succinct way, and is an important channel to get feedback and suggestions from others. It often happens that PhD students bury themselves in their work, which carries a risk of missing out on useful ideas; talking with other people is one way to avoid that.
+
 ## Experimental evaluation
 Systematic evaluation is a central element of a research methodology. Much of the research in our group is empirical, which means that claims and hypotheses are tested in practice.
 
@@ -35,3 +46,4 @@ State-of-the-art: If suitable, it can be a good idea to include some recent stat
 Importantly, try to think of sensible baselines early in your research rather than as an afterthought.
 
 Once you have results from your experiments, you should use the right tools to understand the data. Use good visualisation, including second-order statistics (e.g. standard deviation/error). Statistical hypothesis tests should be used to establish whether observed differences are significant or due to variance. It is crucial to understand the meaning of statistical significance and how to apply such tests correctly. This [guide](https://arxiv.org/abs/2304.01315) on experimental design in RL research (and this [guide](https://arxiv.org/abs/1904.06979) on hypothesis testing) is a useful starting point.
+
