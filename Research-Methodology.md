@@ -1,5 +1,3 @@
-# Research Methodology
-
 ## Problem-driven research
 
 PhD research means finding an important open problem and making significant progress towards solving the problem. Using the right methodology is key in this process, and this is one of the central learning outcomes of your PhD journey.
