@@ -11,28 +11,30 @@ The following structure is helpful:
 
 4) Propose what to do next until the next meeting
 
-Your advisors want to give you helpful feedback. However, remember that supervisors have many such meetings, and it can be challenging to keep all the details in mind between meetings. So, to facilitate valuable feedback, it is helpful to remind advisors of the state of the work and current targets.
+Your advisors want to give you helpful feedback. However, remember that advisors have many such meetings, and keeping all the details in mind between meetings can be challenging. So, to facilitate valuable feedback, it is helpful to remind advisors of the state of the work and current targets.
 
-Preparing for the meeting means that you give some thought to 2) and 3) before the meeting. During the meeting, you should note down all work tasks we agreed on, which can be used for 1) at the next meeting.
+Preparing for the meeting means that you give some thought to 3) and 4) before the meeting. During the meeting, you should note down all work tasks agreed on, which can be used for 2) at the next meeting.
 
-If you want more detailed technical feedback on an idea, it is best if you can send me a write-up of the idea prior to the meeting. Writing it up is also immensely helpful to clarify your own perspective.
+If you want more detailed technical feedback on an idea, it is best to send a write-up before the meeting. Writing it up is also immensely helpful for clarifying your perspective.
 
 
 ## Feedback
 
-One of the most important functions a supervisor provides to you is feedback on your ideas, methods, results, writing, etc. Consider the following:
+One of the most critical functions an advisor provides to you is feedback on your ideas, methods, results, writing, etc. Consider the following:
 
-If you want to discuss a technical idea at a meeting with me, it would be very helpful if you send me a write-up of your idea prior to our meeting so I can take the time and prepare. At least try to think of an organised presentation of your idea on the whiteboard for the meeting, so I can follow step by step.
-If I give you written feedback on a document you prepared, please take the feedback seriously. You should assume that when you send me your next draft, I will check whether and how you addressed my comments. Give your reasons if you decided not to address a more major comment.
-Feedback is a two-way conversation. You should actively ask questions rather than just passively receive feedback. If my feedback doesn't address a particular point that is important to you, then you should always feel free to ask for more feedback on specific points.
+* If you want to discuss a technical idea at a meeting, it would be very helpful if you send a write-up of your idea before the meeting so that he can take the time to prepare. At least try to think of an organized presentation of your idea on the whiteboard (or slides) for the meeting so that he can follow it step by step.
 
-It is a good idea to actively seek feedback from peers and experienced academics. Have an open attitude towards feedback rather than be defensive. This does not mean that you have to accept unfounded criticism or that you have to change your ideas and methods if you disagree with the feedback. However, think carefully about any feedback you get, and whether you may in fact want to change aspects in your work to address the feedback. This may mean extra work, but the resulting improvements can make the difference between an accepted and rejected paper.
+* If he gives you written feedback on a document you prepared, please take the feedback seriously. You should assume that when you send your next draft, he will check whether and how you addressed the comments. Give your reasons if you decided not to address a more major comment.
+Feedback is a two-way conversation. You should actively ask questions rather than just passively receive feedback. If the feedback doesn't address a particular point that is important to you, then you should always feel free to ask for more feedback on specific points.
+
+* It is a good idea to seek feedback from peers and experienced academics actively. Have an open attitude towards feedback rather than be defensive. This does not mean that you have to accept unfounded criticism or that you have to change your ideas and methods if you disagree with the feedback. However, think carefully about any feedback you get and whether you want to change aspects of your work to address the feedback. This may mean extra work, but the improvements can make the difference between an accepted and rejected paper.
 
 ## Assessment
 
-Besides the annual review milestones required by the Department/Institute, I use a combination of short-term and long-term criteria to assess your progress:
+Besides the annual review milestones required by the Department/Institute, He can use a combination of short-term and long-term criteria to assess your progress:
 
-After each individual meeting, we usually agree on a set of tasks to work on until the following meeting. When we meet again, you tell me about your progress on these tasks, giving me a an indication of your short-term progress.
-In the long-term, your PhD research objectives are an important indicator of your progress. How much closer are you now to achieving your research objectives than you were at the start of your PhD?
+* After each meeting, there is an agreed set of tasks to work on until the following meeting. When you meet again, you tell the advisor about your progress on these tasks, giving an indication of your short-term progress.
 
-In addition to the above, I also monitor how you develop your soft skills: the quality of your writing and verbal communication, how you handle feedback and criticism, your ability to give research talks, how you work with others in the group, etc
+* In the long term, your PhD research objectives are an essential indicator of your progress. How much closer are you now to achieving your research objectives than you were at the start of your PhD?
+
+* In addition to the above, he can also monitor how you develop your soft skills: the quality of your writing and verbal communication, how you handle feedback and criticism, your ability to give research talks, how you work with others in the group, etc
