@@ -1,14 +1,17 @@
 ## Meeting
 
-Students should adopt a particular approach to individual meetings: use it as a resource and come prepared to maximize its usefulness. 
+Please consider meetings with your advisor as a resource, and come prepared to maximize its usefulness. 
 
-Each meeting should follow this structure:
+The following structure is helpful:
+1) Use slides (Google Docs or PowerPoint). If you have any figures or plots to show, it is better to put them on the slides before the meeting. Avoid running experiments and generating plots during meetings, as it is not an effective use of meeting time.
 
-1) Recap: what was the state of your work at the last meeting, and what did we agree you would do for the next meeting?
-2) Discuss your progress, problems, ideas
-3) Propose what to do next until the next meeting
+2) Recap: what was the state of your work at the last meeting, and what did we agree you would do for the next meeting?
 
-Your supervisors want to give you helpful feedback. However, keep in mind that supervisors have many such meetings, and it can be difficult for them to keep all the details in mind between meetings. So, to facilitate useful feedback, it is helpful to remind supervisors of the state of the work and current targets.
+3) Discuss your progress, problems, ideas
+
+4) Propose what to do next until the next meeting
+
+Your advisors want to give you helpful feedback. However, remember that supervisors have many such meetings, and it can be challenging to keep all the details in mind between meetings. So, to facilitate valuable feedback, it is helpful to remind advisors of the state of the work and current targets.
 
 Preparing for the meeting means that you give some thought to 2) and 3) before the meeting. During the meeting, you should note down all work tasks we agreed on, which can be used for 1) at the next meeting.
 
