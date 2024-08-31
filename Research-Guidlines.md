@@ -31,10 +31,10 @@ Feedback is a two-way conversation. You should actively ask questions rather tha
 
 ## Assessment
 
-Besides the annual review milestones required by the Department/Institute, He can use a combination of short-term and long-term criteria to assess your progress:
+Besides the annual review milestones required by the Department/Institute, there can be an additional short-term and long-term criteria to assess your progress:
 
 * After each meeting, there is an agreed set of tasks to work on until the following meeting. When you meet again, you tell the advisor about your progress on these tasks, giving an indication of your short-term progress.
 
 * In the long term, your PhD research objectives are an essential indicator of your progress. How much closer are you now to achieving your research objectives than you were at the start of your PhD?
 
-* In addition to the above, he can also monitor how you develop your soft skills: the quality of your writing and verbal communication, how you handle feedback and criticism, your ability to give research talks, how you work with others in the group, etc
+* In addition to the above, there is also an assessment on how you develop your soft skills: the quality of your writing and verbal communication, how you handle feedback and criticism, your ability to give research talks, how you work with others in the group, etc
